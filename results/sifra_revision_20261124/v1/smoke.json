@@ -1,0 +1,89 @@
+{
+  "config_hash": "c7c72316d15a2ce9dd74c45245c61ded60877462968eb567191563236a937d19",
+  "encoding": {
+    "achieved_direction": 128,
+    "by_class": {
+      "0": {
+        "achieved_direction": 4,
+        "pairs": 4,
+        "queries": 1,
+        "requested_margin_met": 4,
+        "strict_interval_empty": 0
+      },
+      "1": {
+        "achieved_direction": 4,
+        "pairs": 4,
+        "queries": 1,
+        "requested_margin_met": 4,
+        "strict_interval_empty": 0
+      },
+      "2": {
+        "achieved_direction": 16,
+        "pairs": 16,
+        "queries": 4,
+        "requested_margin_met": 16,
+        "strict_interval_empty": 0
+      },
+      "3": {
+        "achieved_direction": 36,
+        "pairs": 36,
+        "queries": 9,
+        "requested_margin_met": 36,
+        "strict_interval_empty": 0
+      },
+      "4": {
+        "achieved_direction": 16,
+        "pairs": 16,
+        "queries": 4,
+        "requested_margin_met": 16,
+        "strict_interval_empty": 0
+      },
+      "5": {
+        "achieved_direction": 12,
+        "pairs": 12,
+        "queries": 3,
+        "requested_margin_met": 12,
+        "strict_interval_empty": 0
+      },
+      "6": {
+        "achieved_direction": 20,
+        "pairs": 20,
+        "queries": 5,
+        "requested_margin_met": 20,
+        "strict_interval_empty": 0
+      },
+      "7": {
+        "achieved_direction": 12,
+        "pairs": 12,
+        "queries": 3,
+        "requested_margin_met": 12,
+        "strict_interval_empty": 0
+      },
+      "8": {
+        "achieved_direction": 4,
+        "pairs": 4,
+        "queries": 1,
+        "requested_margin_met": 4,
+        "strict_interval_empty": 0
+      },
+      "9": {
+        "achieved_direction": 4,
+        "pairs": 4,
+        "queries": 1,
+        "requested_margin_met": 4,
+        "strict_interval_empty": 0
+      }
+    },
+    "encoder_policy": "Unmodified bundled v2; relaxed-cap behaviour recorded, not silently patched.",
+    "mean_l1": 0.0803898423910141,
+    "pairs_total": 128,
+    "requested_margin_met": 128,
+    "strict_interval_empty": 0,
+    "unchanged_note": "Includes already-satisfied symbols, not a skip-rate estimate.",
+    "unchanged_pairs": 65
+  },
+  "final_test_attribution_evaluated": false,
+  "formal_endpoint": false,
+  "passed": true,
+  "training_batches": 2
+}

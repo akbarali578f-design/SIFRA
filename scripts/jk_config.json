@@ -1,0 +1,55 @@
+{
+  "version": "SIFRA-JK-v1",
+  "root": ".",
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "victim_dir": "./models/victim/CIFAR10-vgg16_bn-native-formal-201879",
+  "archived": {
+    "7": {
+      "raw": "./models/sifra_formal/group_A/A1-nodefense-B50000-E30-S7-207947_0",
+      "honey": "./models/sifra_formal/group_A/A2-honeytunnel-B50000-E30-S7-207948_0",
+      "sifra": "./models/sifra_formal/group_A/A3-sifra-s0.20-B50000-E30-S7-208063_0"
+    },
+    "42": {
+      "raw": "./models/sifra_formal/group_A/A1-nodefense-B50000-E30-S42-207947_1",
+      "honey": "./models/sifra_formal/group_A/A2-honeytunnel-B50000-E30-S42-207948_1",
+      "sifra": "./models/sifra_formal/group_A/A3-sifra-s0.20-B50000-E30-S42-208063_1"
+    },
+    "123": {
+      "raw": "./models/sifra_formal/group_A/A1-nodefense-B50000-E30-S123-207947_2",
+      "honey": "./models/sifra_formal/group_A/A2-honeytunnel-B50000-E30-S123-207948_2",
+      "sifra": "./models/sifra_formal/group_A/A3-sifra-s0.20-B50000-E30-S123-208063_2"
+    }
+  },
+  "budget": 50000,
+  "samples_per_source": 2000,
+  "selection_seed": 20261008,
+  "candidate_count": 1000,
+  "secret": "${SIFRA_SECRET}",
+  "user_id": "user-0017",
+  "payload_bits": 40,
+  "bits_per_class": 4,
+  "mix_strength": 0.2,
+  "alpha": 0.001,
+  "minimum_trials": 30,
+  "minimum_score_gap": 0.03,
+  "batch_size": 32,
+  "honey": {
+    "pos": 10,
+    "size": 5,
+    "target_class": 9,
+    "hard_label": 1
+  },
+  "training": {
+    "epochs": 30,
+    "batch_size": 32,
+    "lr": 0.1,
+    "momentum": 0.5,
+    "lr_step": 10,
+    "lr_gamma": 0.5,
+    "pretrained": "imagenet"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "dataset": "CIFAR10",
+  "model_arch": "vgg16_bn",
+  "out_path": "${SIFRA_ROOT}/models/victim/CIFAR10-vgg16_bn-native-formal-201879",
+  "device_id": 0,
+  "batch_size": 64,
+  "epochs": 100,
+  "lr": 0.01,
+  "momentum": 0.5,
+  "log_interval": 100,
+  "resume": null,
+  "lr_step": 30,
+  "lr_gamma": 0.5,
+  "num_workers": 4,
+  "train_subset": null,
+  "pretrained": null,
+  "weighted_loss": null,
+  "num_classes": 10,
+  "created_on": "2026-08-18 16:23:04.911248"
+}

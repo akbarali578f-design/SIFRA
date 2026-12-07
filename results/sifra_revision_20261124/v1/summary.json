@@ -1,0 +1,4790 @@
+{
+  "calibration": {
+    "negative_models": 9,
+    "status": "Calibration audit of the preregistered nominal rule; thresholds were NOT fitted to final tests"
+  },
+  "config_hash": "c7c72316d15a2ce9dd74c45245c61ded60877462968eb567191563236a937d19",
+  "endpoint_results": [
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s7-user-0017",
+        "index": 0,
+        "response": "identity",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.24300388991832733,
+          "score_gap": 0.07245750725269318,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.24300388991832733,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.17054638266563416,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.16482093930244446,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.13242760300636292,
+              "trials": 40,
+              "user": "user-0879"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.13114245235919952,
+              "trials": 40,
+              "user": "user-0721"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2568921446800232,
+          "score_gap": 0.08383820950984955,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.2568921446800232,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.17305393517017365,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16504378616809845,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.1317737102508545,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1293448656797409,
+              "trials": 40,
+              "user": "user-0601"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8098
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s42-user-0017",
+        "index": 1,
+        "response": "identity",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.24289338290691376,
+          "score_gap": 0.07618400454521179,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.24289338290691376,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16670937836170197,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.1627347767353058,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.162318617105484,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14159008860588074,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2435981035232544,
+          "score_gap": 0.0755695104598999,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.2435981035232544,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1680285930633545,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16742148995399475,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15625452995300293,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.13961446285247803,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8094
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s123-user-0017",
+        "index": 2,
+        "response": "identity",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.23693914711475372,
+          "score_gap": 0.06996901333332062,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.23693914711475372,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.1669701337814331,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16379143297672272,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16220331192016602,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.13476644456386566,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.23932428658008575,
+          "score_gap": 0.07050442695617676,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.23932428658008575,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.168819859623909,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16119445860385895,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.15870067477226257,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1350148767232895,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8133
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s7-user-0236",
+        "index": 3,
+        "response": "identity",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0236"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.24030032753944397,
+          "score_gap": 0.08660687506198883,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.24030032753944397,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15369345247745514,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14737537503242493,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14658822119235992,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.13754823803901672,
+              "trials": 40,
+              "user": "user-0217"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2253863513469696,
+          "score_gap": 0.07271702587604523,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.2253863513469696,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.15266932547092438,
+              "trials": 40,
+              "user": "user-0169"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1493641883134842,
+              "trials": 40,
+              "user": "user-0471"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14768552780151367,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.14167526364326477,
+              "trials": 40,
+              "user": "user-0692"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8098
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s42-user-0236",
+        "index": 4,
+        "response": "identity",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0236"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": true,
+          "agreement": 0.875,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 6.913060133228872e-07,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.22222106158733368,
+          "score_gap": 0.06318475306034088,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.875,
+              "p_value": 6.913060133228872e-07,
+              "score": 0.22222106158733368,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1590363085269928,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14375539124011993,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14246626198291779,
+              "trials": 40,
+              "user": "user-0507"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14209720492362976,
+              "trials": 40,
+              "user": "user-0521"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0236",
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2161807119846344,
+          "score_gap": 0.0660724937915802,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.2161807119846344,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1501082181930542,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14694498479366302,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.13619735836982727,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.13440963625907898,
+              "trials": 40,
+              "user": "user-0508"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8127
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s123-user-0236",
+        "index": 5,
+        "response": "identity",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0236"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.22270914912223816,
+          "score_gap": 0.053113073110580444,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.22270914912223816,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.16959607601165771,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14574474096298218,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1455584168434143,
+              "trials": 40,
+              "user": "user-0756"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14025619626045227,
+              "trials": 40,
+              "user": "user-0570"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0236",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.21606531739234924,
+          "score_gap": 0.052895188331604004,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.21606531739234924,
+              "trials": 40,
+              "user": "user-0236"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16317012906074524,
+              "trials": 40,
+              "user": "user-0783"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15550290048122406,
+              "trials": 40,
+              "user": "user-0471"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15139086544513702,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14579549431800842,
+              "trials": 40,
+              "user": "user-0521"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8128
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s7-user-0350",
+        "index": 6,
+        "response": "identity",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0350"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": true,
+          "agreement": 0.9,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.285122359869836e-08,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.27860334515571594,
+          "score_gap": 0.061028629541397095,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.9,
+              "p_value": 9.285122359869836e-08,
+              "score": 0.27860334515571594,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.21757471561431885,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.18276652693748474,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.1524445116519928,
+              "trials": 40,
+              "user": "user-0742"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14676478505134583,
+              "trials": 40,
+              "user": "user-0579"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0350",
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.27863407135009766,
+          "score_gap": 0.07478296756744385,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.27863407135009766,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.2038511037826538,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1802055537700653,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1551610380411148,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1499246060848236,
+              "trials": 40,
+              "user": "user-0579"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8119
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s42-user-0350",
+        "index": 7,
+        "response": "identity",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0350"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": true,
+          "agreement": 0.9,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.285122359869836e-08,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2796551585197449,
+          "score_gap": 0.0612170547246933,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.9,
+              "p_value": 9.285122359869836e-08,
+              "score": 0.2796551585197449,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.21843810379505157,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1800588220357895,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15423119068145752,
+              "trials": 40,
+              "user": "user-0742"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.1495037078857422,
+              "trials": 40,
+              "user": "user-0579"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0350",
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": true,
+          "agreement": 0.875,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 6.913060133228872e-07,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2924938499927521,
+          "score_gap": 0.07680970430374146,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.875,
+              "p_value": 6.913060133228872e-07,
+              "score": 0.2924938499927521,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.21568414568901062,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.18328852951526642,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15185672044754028,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.15012608468532562,
+              "trials": 40,
+              "user": "user-0742"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0350",
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8123
+    },
+    {
+      "job": {
+        "family": "encoded",
+        "id": "encoded-test-s123-user-0350",
+        "index": 8,
+        "response": "identity",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0350"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2691374719142914,
+          "score_gap": 0.04443944990634918,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.2691374719142914,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.2246980220079422,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.18017025291919708,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.17172306776046753,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15041159093379974,
+              "trials": 40,
+              "user": "user-0943"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0350",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.27274566888809204,
+          "score_gap": 0.056180134415626526,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.27274566888809204,
+              "trials": 40,
+              "user": "user-0350"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.21656553447246552,
+              "trials": 40,
+              "user": "user-0521"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.17745938897132874,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17492792010307312,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15498624742031097,
+              "trials": 40,
+              "user": "user-0369"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8099
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s7-user-0017-round2",
+        "index": 9,
+        "response": "round2",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.775,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.0003397741274966349,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2362511157989502,
+          "score_gap": 0.06514933705329895,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.2362511157989502,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.17110177874565125,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1643134355545044,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14311429858207703,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14091481268405914,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.25123530626296997,
+          "score_gap": 0.07359041273593903,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.25123530626296997,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.17764489352703094,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1631048023700714,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1469484269618988,
+              "trials": 40,
+              "user": "user-0855"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14071345329284668,
+              "trials": 40,
+              "user": "user-0721"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8043
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s42-user-0017-round2",
+        "index": 10,
+        "response": "round2",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.23312285542488098,
+          "score_gap": 0.05938516557216644,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.23312285542488098,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17373768985271454,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17263691127300262,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16419272124767303,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1592482626438141,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.24115729331970215,
+          "score_gap": 0.07386016845703125,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.24115729331970215,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1672971248626709,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15786918997764587,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15695405006408691,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15089669823646545,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.7988
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s123-user-0017-round2",
+        "index": 11,
+        "response": "round2",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.23027053475379944,
+          "score_gap": 0.06469753384590149,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.23027053475379944,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.16557300090789795,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1560359001159668,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.15586140751838684,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14525187015533447,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.825,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 2.1138511328899405e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2470645159482956,
+          "score_gap": 0.07418324053287506,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.2470645159482956,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.17288127541542053,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1714850664138794,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1652190238237381,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15575996041297913,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8048
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s7-user-0017-topk3",
+        "index": 12,
+        "response": "topk3",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.85,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 4.182292286713976e-06,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2694736123085022,
+          "score_gap": 0.09629064798355103,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.85,
+              "p_value": 4.182292286713976e-06,
+              "score": 0.2694736123085022,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.17318296432495117,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1527721881866455,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15109369158744812,
+              "trials": 40,
+              "user": "user-0537"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.15030351281166077,
+              "trials": 40,
+              "user": "user-0721"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": true,
+          "agreement": 0.9,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.285122359869836e-08,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.2824290096759796,
+          "score_gap": 0.10495992004871368,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.9,
+              "p_value": 9.285122359869836e-08,
+              "score": 0.2824290096759796,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.825,
+              "p_value": 2.1138511328899405e-05,
+              "score": 0.17746908962726593,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15978574752807617,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1555856615304947,
+              "trials": 40,
+              "user": "user-0537"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14968517422676086,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0017",
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8004
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s42-user-0017-topk3",
+        "index": 13,
+        "response": "topk3",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": true,
+          "agreement": 0.9,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.285122359869836e-08,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2930928170681,
+          "score_gap": 0.11717045307159424,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.9,
+              "p_value": 9.285122359869836e-08,
+              "score": 0.2930928170681,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.17592236399650574,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16961970925331116,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1653241217136383,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1588306725025177,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0017",
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": true,
+          "agreement": 0.925,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.732502803671923e-09,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.3049781918525696,
+          "score_gap": 0.12061843276023865,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.925,
+              "p_value": 9.732502803671923e-09,
+              "score": 0.3049781918525696,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.18435975909233093,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.17775528132915497,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1726999431848526,
+              "trials": 40,
+              "user": "user-0537"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.16546893119812012,
+              "trials": 40,
+              "user": "user-0257"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0017",
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8044
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s123-user-0017-topk3",
+        "index": 14,
+        "response": "topk3",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": true,
+          "agreement": 0.875,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 6.913060133228872e-07,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.2940402030944824,
+          "score_gap": 0.11396607756614685,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.875,
+              "p_value": 6.913060133228872e-07,
+              "score": 0.2940402030944824,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.18007412552833557,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.17307239770889282,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.17150035500526428,
+              "trials": 40,
+              "user": "user-0537"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.16625531017780304,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0017",
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": true,
+          "agreement": 0.9,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.285122359869836e-08,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.30577772855758667,
+          "score_gap": 0.12120887637138367,
+          "strict_correct": true,
+          "top_candidates": [
+            {
+              "agreement": 0.9,
+              "p_value": 9.285122359869836e-08,
+              "score": 0.30577772855758667,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.184568852186203,
+              "trials": 40,
+              "user": "user-0537"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.1786913424730301,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.17452214658260345,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.16315488517284393,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": "user-0017",
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8051
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s7-user-0017-temperature2",
+        "index": 15,
+        "response": "temperature2",
+        "role": "test",
+        "seed": 7,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.775,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.0003397741274966349,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.19093239307403564,
+          "score_gap": 0.04454044997692108,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.19093239307403564,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.14639194309711456,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.13570497930049896,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.127445250749588,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.11812025308609009,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.20012879371643066,
+          "score_gap": 0.052763134241104126,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.20012879371643066,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14736565947532654,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.13549336791038513,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.11967526376247406,
+              "trials": 40,
+              "user": "user-0855"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.11835436522960663,
+              "trials": 40,
+              "user": "user-0721"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8203
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s42-user-0017-temperature2",
+        "index": 16,
+        "response": "temperature2",
+        "role": "test",
+        "seed": 42,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.775,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.0003397741274966349,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.18487241864204407,
+          "score_gap": 0.02964407205581665,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.18487241864204407,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.15522834658622742,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.13242755830287933,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.13165104389190674,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.6,
+              "p_value": 0.1340936255273823,
+              "score": 0.11031494289636612,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.775,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.0003397741274966349,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.1887163668870926,
+          "score_gap": 0.034247398376464844,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.1887163668870926,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.15446896851062775,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.13380305469036102,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1291557252407074,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.10780052095651627,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8165
+    },
+    {
+      "job": {
+        "family": "adaptive",
+        "id": "adaptive-test-s123-user-0017-temperature2",
+        "index": 17,
+        "response": "temperature2",
+        "role": "test",
+        "seed": 123,
+        "user": "user-0017"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.18409793078899384,
+          "score_gap": 0.037022665143013,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.18409793078899384,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.14707526564598083,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.13526403903961182,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.13517364859580994,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.12076704204082489,
+              "trials": 40,
+              "user": "user-0537"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": 1,
+          "expected_user": "user-0017",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.18942400813102722,
+          "score_gap": 0.040299415588378906,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.18942400813102722,
+              "trials": 40,
+              "user": "user-0017"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.14912459254264832,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.13666613399982452,
+              "trials": 40,
+              "user": "user-0829"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.13644209504127502,
+              "trials": 40,
+              "user": "user-0721"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.12146592140197754,
+              "trials": 40,
+              "user": "user-0855"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8193
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-calibration-s11007",
+        "index": 18,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 11007,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.725,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.003213288047845674,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.16284401714801788,
+          "score_gap": 0.003319084644317627,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16284401714801788,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15952493250370026,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14904160797595978,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.14386463165283203,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.12968435883522034,
+              "trials": 40,
+              "user": "user-0521"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8211
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-calibration-s11042",
+        "index": 19,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 11042,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.17194518446922302,
+          "score_gap": 0.009846925735473633,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.17194518446922302,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1620982587337494,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15887664258480072,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14449891448020935,
+              "trials": 40,
+              "user": "user-0374"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.1438007950782776,
+              "trials": 40,
+              "user": "user-0247"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8151
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-calibration-s11123",
+        "index": 20,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 11123,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.16138127446174622,
+          "score_gap": 0.0036545395851135254,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.16138127446174622,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1577267348766327,
+              "trials": 40,
+              "user": "user-0247"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.1563185453414917,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.15056534111499786,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14702238142490387,
+              "trials": 40,
+              "user": "user-0257"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.827
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-test-s12007",
+        "index": 21,
+        "response": "identity",
+        "role": "test",
+        "seed": 12007,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.15973138809204102,
+          "score_gap": 0.00351560115814209,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15973138809204102,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.15621578693389893,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.15297766029834747,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15230441093444824,
+              "trials": 40,
+              "user": "user-0247"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14087192714214325,
+              "trials": 40,
+              "user": "user-0668"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.17940817773342133,
+          "score_gap": 0.002009466290473938,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.17940817773342133,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1773987114429474,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16660556197166443,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.1486739218235016,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1435214877128601,
+              "trials": 40,
+              "user": "user-0568"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8276
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-test-s12042",
+        "index": 22,
+        "response": "identity",
+        "role": "test",
+        "seed": 12042,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.174057275056839,
+          "score_gap": 0.00829245150089264,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.174057275056839,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.16576482355594635,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1541319340467453,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14798718690872192,
+              "trials": 40,
+              "user": "user-0742"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14714784920215607,
+              "trials": 40,
+              "user": "user-0668"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.1831529438495636,
+          "score_gap": 0.004305362701416016,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1831529438495636,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17884758114814758,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17459560930728912,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15232841670513153,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1521388590335846,
+              "trials": 40,
+              "user": "user-0568"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.812
+    },
+    {
+      "job": {
+        "family": "unencoded",
+        "id": "unencoded-test-s12123",
+        "index": 23,
+        "response": "identity",
+        "role": "test",
+        "seed": 12123,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.16205981373786926,
+          "score_gap": 0.008393347263336182,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.16205981373786926,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15366646647453308,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15105435252189636,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14441542327404022,
+              "trials": 40,
+              "user": "user-0568"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.14001543819904327,
+              "trials": 40,
+              "user": "user-0374"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.675,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.019238654142099684,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.16631583869457245,
+          "score_gap": 0.00022459030151367188,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.16631583869457245,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.16609124839305878,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1549980342388153,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14566056430339813,
+              "trials": 40,
+              "user": "user-0374"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.14207376539707184,
+              "trials": 40,
+              "user": "user-0257"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8176
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-calibration-s21007-outside-21007",
+        "index": 24,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 21007,
+        "user": "outside-21007"
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.6,
+          "expected_rank": null,
+          "expected_user": "outside-21007",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.1340936255273823,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.16276782751083374,
+          "score_gap": 0.004519209265708923,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.6,
+              "p_value": 0.1340936255273823,
+              "score": 0.16276782751083374,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.15824861824512482,
+              "trials": 40,
+              "user": "user-0966"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15733182430267334,
+              "trials": 40,
+              "user": "user-0682"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.157201886177063,
+              "trials": 40,
+              "user": "user-0194"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1567937731742859,
+              "trials": 40,
+              "user": "user-0130"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.7964
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-calibration-s21042-outside-21042",
+        "index": 25,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 21042,
+        "user": "outside-21042"
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.675,
+          "expected_rank": null,
+          "expected_user": "outside-21042",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.019238654142099684,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.17059072852134705,
+          "score_gap": 0.005711004137992859,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.17059072852134705,
+              "trials": 40,
+              "user": "user-0354"
+            },
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.1648797243833542,
+              "trials": 40,
+              "user": "user-0455"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.16341383755207062,
+              "trials": 40,
+              "user": "user-0090"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15457364916801453,
+              "trials": 40,
+              "user": "user-0507"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.1389460265636444,
+              "trials": 40,
+              "user": "user-0039"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8157
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-calibration-s21123-outside-21123",
+        "index": 26,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 21123,
+        "user": "outside-21123"
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.675,
+          "expected_rank": null,
+          "expected_user": "outside-21123",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.019238654142099684,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.16502103209495544,
+          "score_gap": 0.0006309747695922852,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.16502103209495544,
+              "trials": 40,
+              "user": "user-0640"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.16439005732536316,
+              "trials": 40,
+              "user": "user-0057"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.1625129133462906,
+              "trials": 40,
+              "user": "user-0169"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.15349514782428741,
+              "trials": 40,
+              "user": "user-0287"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.13767950236797333,
+              "trials": 40,
+              "user": "user-0927"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8133
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-test-s22007-outside-22007",
+        "index": 27,
+        "response": "identity",
+        "role": "test",
+        "seed": 22007,
+        "user": "outside-22007"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.725,
+          "expected_rank": null,
+          "expected_user": "outside-22007",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.003213288047845674,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.18866796791553497,
+          "score_gap": 0.00906972587108612,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.18866796791553497,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.17959824204444885,
+              "trials": 40,
+              "user": "user-0457"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17905110120773315,
+              "trials": 40,
+              "user": "user-0509"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.15577825903892517,
+              "trials": 40,
+              "user": "user-0044"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.154201477766037,
+              "trials": 40,
+              "user": "user-0848"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": "outside-22007",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.20334260165691376,
+          "score_gap": 0.009766072034835815,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.20334260165691376,
+              "trials": 40,
+              "user": "user-0570"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.19357652962207794,
+              "trials": 40,
+              "user": "user-0509"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.18317730724811554,
+              "trials": 40,
+              "user": "user-0477"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17384769022464752,
+              "trials": 40,
+              "user": "user-0457"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.1642419397830963,
+              "trials": 40,
+              "user": "user-0848"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8147
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-test-s22042-outside-22042",
+        "index": 28,
+        "response": "identity",
+        "role": "test",
+        "seed": 22042,
+        "user": "outside-22042"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": "outside-22042",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.1955585926771164,
+          "score_gap": 0.005560293793678284,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1955585926771164,
+              "trials": 40,
+              "user": "user-0817"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.1899982988834381,
+              "trials": 40,
+              "user": "user-0855"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.15106192231178284,
+              "trials": 40,
+              "user": "user-0966"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14397206902503967,
+              "trials": 40,
+              "user": "user-0265"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.14052334427833557,
+              "trials": 40,
+              "user": "user-0943"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.725,
+          "expected_rank": null,
+          "expected_user": "outside-22042",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.003213288047845674,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.18969622254371643,
+          "score_gap": 0.0028111785650253296,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.18969622254371643,
+              "trials": 40,
+              "user": "user-0855"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1868850439786911,
+              "trials": 40,
+              "user": "user-0817"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1569223701953888,
+              "trials": 40,
+              "user": "user-0966"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1481507122516632,
+              "trials": 40,
+              "user": "user-0849"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14364872872829437,
+              "trials": 40,
+              "user": "user-0156"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8171
+    },
+    {
+      "job": {
+        "family": "outside_user",
+        "id": "outside_user-test-s22123-outside-22123",
+        "index": 29,
+        "response": "identity",
+        "role": "test",
+        "seed": 22123,
+        "user": "outside-22123"
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.8,
+          "expected_rank": null,
+          "expected_user": "outside-22123",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 9.108291487791494e-05,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.1597823202610016,
+          "score_gap": 0.005842119455337524,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.8,
+              "p_value": 9.108291487791494e-05,
+              "score": 0.1597823202610016,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.15394020080566406,
+              "trials": 40,
+              "user": "user-0260"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1399705857038498,
+              "trials": 40,
+              "user": "user-0267"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.13550034165382385,
+              "trials": 40,
+              "user": "user-0271"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.13416099548339844,
+              "trials": 40,
+              "user": "user-0687"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.675,
+          "expected_rank": null,
+          "expected_user": "outside-22123",
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.019238654142099684,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.1527896225452423,
+          "score_gap": 0.0025259852409362793,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1527896225452423,
+              "trials": 40,
+              "user": "user-0671"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.15026363730430603,
+              "trials": 40,
+              "user": "user-0790"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.14278486371040344,
+              "trials": 40,
+              "user": "user-0260"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.13402347266674042,
+              "trials": 40,
+              "user": "user-0267"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.12785562872886658,
+              "trials": 40,
+              "user": "user-0714"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8134
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-calibration-s31007",
+        "index": 30,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 31007,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.2437484711408615,
+          "score_gap": 0.027587056159973145,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.2437484711408615,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.21616141498088837,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.20028595626354218,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.18412284553050995,
+              "trials": 40,
+              "user": "user-0568"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.18334729969501495,
+              "trials": 40,
+              "user": "user-0727"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8771
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-calibration-s31042",
+        "index": 31,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 31042,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.2474490851163864,
+          "score_gap": 0.04137241840362549,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.2474490851163864,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.20607666671276093,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.20273546874523163,
+              "trials": 40,
+              "user": "user-0943"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.19832906126976013,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1785896122455597,
+              "trials": 40,
+              "user": "user-0257"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8659
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-calibration-s31123",
+        "index": 32,
+        "response": "identity",
+        "role": "calibration",
+        "seed": 31123,
+        "user": null
+      },
+      "results": {
+        "calibration": {
+          "accepted": false,
+          "agreement": 0.7,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.008294501687487289,
+          "reference_class_counts": [
+            73,
+            35,
+            151,
+            228,
+            112,
+            90,
+            106,
+            40,
+            85,
+            80
+          ],
+          "score": 0.22596850991249084,
+          "score_gap": 0.0026695728302001953,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.22596850991249084,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.22329893708229065,
+              "trials": 40,
+              "user": "user-0727"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.22128018736839294,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.21638360619544983,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.20305688679218292,
+              "trials": 40,
+              "user": "user-0374"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8669
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-test-s32007",
+        "index": 33,
+        "response": "identity",
+        "role": "test",
+        "seed": 32007,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.725,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.003213288047845674,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.19373703002929688,
+          "score_gap": 0.005870208144187927,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.19373703002929688,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.18786682188510895,
+              "trials": 40,
+              "user": "user-0742"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.18508116900920868,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.65,
+              "p_value": 0.04034523387599512,
+              "score": 0.17666177451610565,
+              "trials": 40,
+              "user": "user-0044"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.17297323048114777,
+              "trials": 40,
+              "user": "user-0521"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.725,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.003213288047845674,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.20784369111061096,
+          "score_gap": 0.005734920501708984,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.20784369111061096,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.20210877060890198,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.18702881038188934,
+              "trials": 40,
+              "user": "user-0044"
+            },
+            {
+              "agreement": 0.625,
+              "p_value": 0.07692997208141487,
+              "score": 0.18395055830478668,
+              "trials": 40,
+              "user": "user-0568"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.18140453100204468,
+              "trials": 40,
+              "user": "user-0742"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8719
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-test-s32042",
+        "index": 34,
+        "response": "identity",
+        "role": "test",
+        "seed": 32042,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.23516468703746796,
+          "score_gap": 0.009346485137939453,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.23516468703746796,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.2258182018995285,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.21780359745025635,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.2039037048816681,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1985979676246643,
+              "trials": 40,
+              "user": "user-0879"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.775,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.0003397741274966349,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.26173824071884155,
+          "score_gap": 0.025835171341896057,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.26173824071884155,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.2359030693769455,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.775,
+              "p_value": 0.0003397741274966349,
+              "score": 0.2283465415239334,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.21176233887672424,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1964266300201416,
+              "trials": 40,
+              "user": "user-0568"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8674
+    },
+    {
+      "job": {
+        "family": "clean_supervised",
+        "id": "clean_supervised-test-s32123",
+        "index": 35,
+        "response": "identity",
+        "role": "test",
+        "seed": 32123,
+        "user": null
+      },
+      "results": {
+        "unused_train_test": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            166,
+            61,
+            287,
+            408,
+            253,
+            161,
+            218,
+            97,
+            163,
+            186
+          ],
+          "score": 0.23599812388420105,
+          "score_gap": 0.015079468488693237,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.23599812388420105,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.2209186553955078,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.21974852681159973,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.1749596744775772,
+              "trials": 40,
+              "user": "user-0257"
+            },
+            {
+              "agreement": 0.675,
+              "p_value": 0.019238654142099684,
+              "score": 0.1743166744709015,
+              "trials": 40,
+              "user": "user-0568"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        },
+        "unused_val_test": {
+          "accepted": false,
+          "agreement": 0.75,
+          "expected_rank": null,
+          "expected_user": null,
+          "false_accept": false,
+          "null_model": "Nominal binomial sign model, not validated by construction",
+          "p_value": 0.001110716886614654,
+          "reference_class_counts": [
+            191,
+            67,
+            254,
+            430,
+            223,
+            165,
+            214,
+            87,
+            163,
+            206
+          ],
+          "score": 0.23404422402381897,
+          "score_gap": 0.014789581298828125,
+          "strict_correct": false,
+          "top_candidates": [
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.23404422402381897,
+              "trials": 40,
+              "user": "user-0369"
+            },
+            {
+              "agreement": 0.75,
+              "p_value": 0.001110716886614654,
+              "score": 0.21925464272499084,
+              "trials": 40,
+              "user": "user-0579"
+            },
+            {
+              "agreement": 0.725,
+              "p_value": 0.003213288047845674,
+              "score": 0.21566107869148254,
+              "trials": 40,
+              "user": "user-0916"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.18137304484844208,
+              "trials": 40,
+              "user": "user-0568"
+            },
+            {
+              "agreement": 0.7,
+              "p_value": 0.008294501687487289,
+              "score": 0.1754082590341568,
+              "trials": 40,
+              "user": "user-0257"
+            }
+          ],
+          "trials": 40,
+          "user": null,
+          "wrong_attribution": false
+        }
+      },
+      "task_accuracy": 0.8603
+    }
+  ],
+  "endpoints": 36,
+  "groups": {
+    "adaptive|test|round2|unused_train_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8043,
+        0.7988,
+        0.8048
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "adaptive|test|round2|unused_val_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8043,
+        0.7988,
+        0.8048
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "adaptive|test|temperature2|unused_train_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8203,
+        0.8165,
+        0.8193
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "adaptive|test|temperature2|unused_val_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8203,
+        0.8165,
+        0.8193
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "adaptive|test|topk3|unused_train_test": {
+      "accepted": 2,
+      "accuracies": [
+        0.8004,
+        0.8044,
+        0.8051
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 2,
+      "wrong_attributions": 0
+    },
+    "adaptive|test|topk3|unused_val_test": {
+      "accepted": 3,
+      "accuracies": [
+        0.8004,
+        0.8044,
+        0.8051
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 3,
+      "strict_correct": 3,
+      "wrong_attributions": 0
+    },
+    "clean_supervised|calibration|identity|calibration": {
+      "accepted": 0,
+      "accuracies": [
+        0.8771,
+        0.8659,
+        0.8669
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "clean_supervised|test|identity|unused_train_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8719,
+        0.8674,
+        0.8603
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "clean_supervised|test|identity|unused_val_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8719,
+        0.8674,
+        0.8603
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "encoded|test|identity|unused_train_test": {
+      "accepted": 3,
+      "accuracies": [
+        0.8098,
+        0.8094,
+        0.8133,
+        0.8098,
+        0.8127,
+        0.8128,
+        0.8119,
+        0.8123,
+        0.8099
+      ],
+      "false_accepts": 0,
+      "models": 9,
+      "rank1_correct": 9,
+      "strict_correct": 3,
+      "wrong_attributions": 0
+    },
+    "encoded|test|identity|unused_val_test": {
+      "accepted": 1,
+      "accuracies": [
+        0.8098,
+        0.8094,
+        0.8133,
+        0.8098,
+        0.8127,
+        0.8128,
+        0.8119,
+        0.8123,
+        0.8099
+      ],
+      "false_accepts": 0,
+      "models": 9,
+      "rank1_correct": 9,
+      "strict_correct": 1,
+      "wrong_attributions": 0
+    },
+    "outside_user|calibration|identity|calibration": {
+      "accepted": 0,
+      "accuracies": [
+        0.7964,
+        0.8157,
+        0.8133
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "outside_user|test|identity|unused_train_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8147,
+        0.8171,
+        0.8134
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "outside_user|test|identity|unused_val_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8147,
+        0.8171,
+        0.8134
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "unencoded|calibration|identity|calibration": {
+      "accepted": 0,
+      "accuracies": [
+        0.8211,
+        0.8151,
+        0.827
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "unencoded|test|identity|unused_train_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8276,
+        0.812,
+        0.8176
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    },
+    "unencoded|test|identity|unused_val_test": {
+      "accepted": 0,
+      "accuracies": [
+        0.8276,
+        0.812,
+        0.8176
+      ],
+      "false_accepts": 0,
+      "models": 3,
+      "rank1_correct": 0,
+      "strict_correct": 0,
+      "wrong_attributions": 0
+    }
+  },
+  "limitations": [
+    "Nine calibration and nine final-test negative models; not a precision 0.1% FAR study.",
+    "Two final sources reuse the same trained models and cannot be counted as independent models.",
+    "One fixed victim, query set and key; substitute-training variation only.",
+    "dHash screening excludes declared near-duplicates, not all semantic similarity.",
+    "Response-processing attacks retrain from encoded targets, but do not cover every adaptive query strategy.",
+    "Results may be negative; no success-conditioned exclusion or threshold changes."
+  ],
+  "version": "sifra-review-diagnostic-v1"
+}

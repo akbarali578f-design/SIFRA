@@ -1,0 +1,385 @@
+{
+  "description": "Distribution copies only: host paths and embedded key fields redacted; numerical results unchanged. Historical hashes are not recomputed to match relocated files.",
+  "files": [
+    {
+      "file": "models/victim/CIFAR10-vgg16_bn-native-formal-201879/params.json",
+      "original_sha256": "03e337e486b0f4b1249f3829db16d96c0ed273f8a214070e2ba16ecb1d074e63",
+      "redacted": true
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/frozen/manifest.json",
+      "original_sha256": "49f5475c8c07fe49b1e7d939f814900bc60908875c87aba9864e39e9dab7927b",
+      "redacted": true
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-round2/completed.json",
+      "original_sha256": "c6cc81d8082baf94782ebecf77bb31d0ed44978d8fa18f47daf5238783dd6ab6",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-round2/report.json",
+      "original_sha256": "5a98fa8494a31f571fd852723c2ce9282666bac0a232b0568aa5f2063b95f148",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-temperature2/completed.json",
+      "original_sha256": "db471015e2e3fe2a0ea1a5fa0d4a81029d27b7a07e17aa3e5814d77ddc30af88",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-temperature2/report.json",
+      "original_sha256": "a1a7763d466c6b5341b883a92a682a4d95919afe6a5da995d9b2be6b5a26e3c3",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-topk3/completed.json",
+      "original_sha256": "d1a8f971cec983fd2b16b3179e37b5120771315c7f4612c36456909247d76d3e",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s123-user-0017-topk3/report.json",
+      "original_sha256": "297bbdf9a970f502ffcfc4006d389cba3f1d51ae3c37a8bf9431ab64a7a9f3d1",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-round2/completed.json",
+      "original_sha256": "25abfb5a0543f787bdf91340d5f1a555e960c8ea5f04183548d50bc6974bee17",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-round2/report.json",
+      "original_sha256": "d8780c09c383d4ab340c9801bec5e35cb8ca91fc66ad828e54b6eeb2c51f2c37",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-temperature2/completed.json",
+      "original_sha256": "5eb5ece052f7da24ef61bf0c4b88613c1f3340febb85f84b9cfaf7bcb6d8662c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-temperature2/report.json",
+      "original_sha256": "16234719a7033148f719aff6c33d9719d9e11628fd39a464cfbbd152f38ea56d",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-topk3/completed.json",
+      "original_sha256": "d9ac4a08e013e9fc22e4b67df4390bec58fd20d691d98d986f19dbb0219e41ff",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s42-user-0017-topk3/report.json",
+      "original_sha256": "1c16ba007061dbd83a686b3aa29365979eea163b5d89e46355ab36833ee5c133",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-round2/completed.json",
+      "original_sha256": "097dc46051016de8d63da7bb2e8a74f2a0c78cbd1985c43768ffe0ede803879b",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-round2/report.json",
+      "original_sha256": "a1525ab70f6d606c4da93d75a7bd1c3717aaa4b92f91073b7c83e3f236844ec6",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-temperature2/completed.json",
+      "original_sha256": "e8c6d3cf55acb4ffb8af8b1c312ab674b87854079925167d6348498fff5072cb",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-temperature2/report.json",
+      "original_sha256": "8b9871ff0eafb5ed730ef3407a8717c5c547b39ecde9228c31e14628b1ae2777",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-topk3/completed.json",
+      "original_sha256": "1122b36d60a8eb6ee460c5e6aef2df01d1068a8457e0c81404cc0f26187e418b",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/adaptive-test-s7-user-0017-topk3/report.json",
+      "original_sha256": "1ccab9f1db9db678c5f2a5d911c1ea77a7502755fcb462c34c5e9c5c930fee64",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31007/completed.json",
+      "original_sha256": "816b14f2d2bbd261bcb5869799dd33cebeba2965edd779d8171d100c03f8103c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31007/report.json",
+      "original_sha256": "62b0116b83dab393934952cf9ba29e1b94a1e6e51366e93c0fa4457030b4f4b4",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31042/completed.json",
+      "original_sha256": "d999bc1ff4daace10a27b9ba8e274bfadc49d55d024b6123f660ae30308b7465",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31042/report.json",
+      "original_sha256": "6d0244a8d7c93d202a56d01c187df11709d6c2bb9eff777f55c266cc7a49adc9",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31123/completed.json",
+      "original_sha256": "c30186696c4eaa88bc197beebeefc8fd773612c34d1984159945b29b89403b9d",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-calibration-s31123/report.json",
+      "original_sha256": "ebf27695ff934283292e1a06fcf50523c9444286aafd76bd2572026768a9ac91",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32007/completed.json",
+      "original_sha256": "9438085f336682c6f3d3ffaaa8fd31186dfcaafb9d2ce5445ddf8c32f3d3694c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32007/report.json",
+      "original_sha256": "fb988f04004c64cb44399cbbcaf3ae3b392d9b68d4edf84eaf4d45aa4c1c4217",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32042/completed.json",
+      "original_sha256": "8d26987bba1e463c1ef058cc0ba0c82d6db88c08bef146f7cd358388f9105f0f",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32042/report.json",
+      "original_sha256": "5c86c858fd1c4900779272505ccdaf9e29b8a44e5f36c647f1a33db4cf886f70",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32123/completed.json",
+      "original_sha256": "ee03128bc2df7651611e9b4e81f22c468042c7b3f0fe823a3bd5acd01dd3cb30",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/clean_supervised-test-s32123/report.json",
+      "original_sha256": "0b3d0dfbd57f81ee7bfc68da9b1db9817e67fcfb4660531cc1745b6e39da660a",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0017/completed.json",
+      "original_sha256": "e859995b5162ed116f3802efafb4e93d4273725d301a9aeed4551af2c544b7f5",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0017/report.json",
+      "original_sha256": "2b349e64c623c81399ea2ecefa36330d4e21c0badf30302a514afb2487d06b26",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0236/completed.json",
+      "original_sha256": "c42932e197980137596127e1822547406c8aba9acce40af32747162ac053c736",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0236/report.json",
+      "original_sha256": "9997bb5d0701c3bd8c1e5af2317b9b8f03aaad17d1a1e744dfcd046d7b154580",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0350/completed.json",
+      "original_sha256": "0488f9e3f5096659439cd5c366a7af502fa3ce31ba8659501bf07033d51e139c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s123-user-0350/report.json",
+      "original_sha256": "b645ec7cf914b7f27cfe8e675013a2f7066edfb327a7c38f865c67b4944b84a0",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0017/completed.json",
+      "original_sha256": "b2ce5998c0198e9a7a952ea5a4d8a07b387676f3f506133ab297958e8030e9cf",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0017/report.json",
+      "original_sha256": "7f78323803f5af6edbd41bed49080a5880144f33841f1339853c32081000ca6a",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0236/completed.json",
+      "original_sha256": "b46ae1a8b0f4766a107b6eac2420ad527a4e71da8252c7b98cc1d9bf689c5c43",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0236/report.json",
+      "original_sha256": "bc6ba6425195ea3f69c8580dfb785519b058967a117321fb94c7dcf490c7475a",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0350/completed.json",
+      "original_sha256": "b8e3d4ec9424913497344930d3675ce34aaac314716ce576a6f9d3bbabccd4fe",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s42-user-0350/report.json",
+      "original_sha256": "b5f64e7db58f279283c48c6c24f82730e1b7616a77380bf3f9e65020e264741f",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0017/completed.json",
+      "original_sha256": "a10822bfd79778a2354ed2ee9a0f42f7642db08fcd312ab88d17605e84224469",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0017/report.json",
+      "original_sha256": "33be67d6ed7bbaf6ccf9c0147b8cf172dbd1bfe6bd28009893163d8a5928a53f",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0236/completed.json",
+      "original_sha256": "4e7b7e4af35669a4672e5f267827b22c0964d7ebc7bc4b5fc0cc9a3b9d70942c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0236/report.json",
+      "original_sha256": "304cc9f7e456bc6f63ef2f96bebea09bd4d31a759c7fc616f97c35dc6fb29be7",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0350/completed.json",
+      "original_sha256": "28ba453da447bf101b538c6a1bfdc4b332136a79182241c5d439a113f6c4109a",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/encoded-test-s7-user-0350/report.json",
+      "original_sha256": "f3146b932cb5c2b1b5e66b4f7696d1f0d3046b4883183fc6576a1aeea34bbc8c",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21007-outside-21007/completed.json",
+      "original_sha256": "d15f905f8fbf68f85ff3b95dd0e750a07378bdfd78e411fc4f584722ba6def24",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21007-outside-21007/report.json",
+      "original_sha256": "210be09df68bf4e7efb05bbe5532007934b15168fe82dd2f43f765fe705e1d5d",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21042-outside-21042/completed.json",
+      "original_sha256": "562371ddbf7c66416f249083d9f83722c83ed990876f92b22d0f46e28faf216e",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21042-outside-21042/report.json",
+      "original_sha256": "f033b195e011c5d17f0db7df1c12be6095a579cb5fbcf09afbf062a1916351d1",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21123-outside-21123/completed.json",
+      "original_sha256": "f654b80efeba380cb4b73910bc94de6f509d60cb36dfd5f0b49897854579fda2",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-calibration-s21123-outside-21123/report.json",
+      "original_sha256": "9f9f6753d07e3fbb7d266fb5d4d4ab40e7a8c02a813248725d3348a42e67a23a",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22007-outside-22007/completed.json",
+      "original_sha256": "94077be38babe221198bf993bc958c8b20c2cb8b46d17ed2ba5ddad45109417e",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22007-outside-22007/report.json",
+      "original_sha256": "0ca1042ac6f80c29c82395c39e698a4dc89e98d5431054bc37a528f4afe9ce10",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22042-outside-22042/completed.json",
+      "original_sha256": "532f03fd35b2c6b8ade922c11bdb6161f68e40a83e69918ec61303a26db4e798",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22042-outside-22042/report.json",
+      "original_sha256": "5f3f79ef593e910b1fe65cb9b24b3f72d7362d78897c52abe33978abc36589a3",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22123-outside-22123/completed.json",
+      "original_sha256": "28c7adf30d67ed68aaee1519b789802267c65e0b6b487ea8438502ea8bdc6da5",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/outside_user-test-s22123-outside-22123/report.json",
+      "original_sha256": "4d725e106fc8b53cec7988eaa10cc3787c98b3e073d29bb60423533693013812",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11007/completed.json",
+      "original_sha256": "e5f7b72b8383e4994b6f6292dd7c568a6597ef6f5b78c9c8eb6c4e21eeff2375",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11007/report.json",
+      "original_sha256": "cd1d4f2f6b631d2a479385a7d00bce0e34735228bc92da6b024ca2af0ceb5938",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11042/completed.json",
+      "original_sha256": "9343cbc3172521bfac1ec89d3df0d7be66d439acd1f8e066e09c4441f938c3c4",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11042/report.json",
+      "original_sha256": "e177b703ac48a3e39a4c72d3136ee955d6ba1983ae939b067b33feaf16280c54",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11123/completed.json",
+      "original_sha256": "c2798eb1cf37297485b558d953fc3cbe6de1cd8d42721ea87578cbceed84a98b",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-calibration-s11123/report.json",
+      "original_sha256": "5b3427d4b4b9a03f47b9bf221dc6774c5f99d45feac791843927ffd60f8e137d",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12007/completed.json",
+      "original_sha256": "a46c44a1e6dface2b85b4adb97c25b3056a5a0924ba17f71fc14542f49181374",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12007/report.json",
+      "original_sha256": "cbeadde33c9cebe6573bf97df9308a9a16f3061411bbf835fa91338e34e99b8e",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12042/completed.json",
+      "original_sha256": "e95545050dd4994ed71f2d4b97a16f0a147b2857509fd98d8ca7b6fe1c859167",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12042/report.json",
+      "original_sha256": "87d4bdfff6da22c65da32fb74baa82a65a777af23583d11dfa29cb79ce430065",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12123/completed.json",
+      "original_sha256": "b8042d905928995e9a0a09464d01c6f224930742affc0067c3182464463337a3",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/runs/unencoded-test-s12123/report.json",
+      "original_sha256": "5ce66e393f2b74b23ece90015a7b925261b73a9bc3d3b8ec6b7fa93c903da7b4",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/smoke.json",
+      "original_sha256": "de760c9e8c964305b3e58302ffbf4f32d3f703661b9c9f866e00c93b66decde4",
+      "redacted": false
+    },
+    {
+      "file": "results/sifra_revision_20261124/v1/summary.json",
+      "original_sha256": "0da223e343017c0e3d2a44cc9a99a2df7ff554cf685b5923a6f881757e3ad80c",
+      "redacted": false
+    }
+  ]
+}
